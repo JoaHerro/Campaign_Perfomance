@@ -126,6 +126,5 @@ This project was created to:
 - Include audience/geo segmentation for deeper insights  
 - Add drill-through pages for campaign-level deep dives  
 - Integrate YoY and MoM comparison views  
-- Publish the dashboard to Power BI Service with scheduled refresh  
 - Add bookmarks for KPI vs. Trend toggle views  
 
